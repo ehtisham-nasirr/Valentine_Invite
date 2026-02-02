@@ -61,7 +61,7 @@ const App: React.FC = () => {
               <h1 className="text-4xl md:text-6xl font-pacifico text-rose-600 mb-8">
                 Love! Let's make this day full of love, happiness and Quality time?
               </h1>
-              <p className="text-slate-500 italic text-lg"> Please be with me this time...</p>
+              <p className="text-slate-500 italic text-lg"> Please be with me this time to make countless memories...</p>
             </div>
             <div className="flex gap-6 items-center mt-4">
               <button
