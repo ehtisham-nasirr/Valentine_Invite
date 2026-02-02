@@ -59,9 +59,9 @@ const App: React.FC = () => {
                 className="w-64 h-64 rounded-2xl shadow-2xl object-cover mb-10 border-4 border-white mx-auto"
               />
               <h1 className="text-4xl md:text-6xl font-pacifico text-rose-600 mb-8">
-                Are you ready?
+                Love! Let's make this day full of love, happiness and Quality time?
               </h1>
-              <p className="text-slate-500 italic text-lg">Something special is waiting for you...</p>
+              <p className="text-slate-500 italic text-lg"> Please be with me this time...</p>
             </div>
             <div className="flex gap-6 items-center mt-4">
               <button
@@ -85,7 +85,7 @@ const App: React.FC = () => {
                 className="w-64 h-64 rounded-2xl shadow-2xl object-cover mb-10 border-4 border-white mx-auto"
               />
               <h1 className="text-3xl md:text-5xl font-pacifico text-rose-600 mb-8 px-4 leading-relaxed">
-                Let's meet at 13th Feb 2026!
+                Let's meet between 11th to 13th Feb 2026!
               </h1>
               <div className="bg-rose-100 p-4 rounded-xl inline-block mt-4 mb-2 shadow-inner">
                 <p className="text-rose-700 font-bold text-lg">Mark your calendar! 📅</p>
@@ -117,7 +117,7 @@ const App: React.FC = () => {
               />
             </div>
             <h1 className="text-5xl md:text-8xl font-pacifico text-rose-600 mb-10 drop-shadow-lg text-center">
-              Love you alot Janah ❤️
+              Love you alot Janah mery Paru bachy ❤️
             </h1>
             <p className="text-rose-400 text-2xl font-medium animate-bounce mt-4">
               Forever and Always.
