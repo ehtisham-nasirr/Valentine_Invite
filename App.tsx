@@ -107,24 +107,24 @@ const App: React.FC = () => {
 
       case Step.FINAL:
         return (
-          <div className="flex flex-col items-center justify-center animate-in zoom-in duration-1000">
-            <div className="relative">
+          <div className="flex flex-col items-center justify-center animate-in zoom-in duration-1000 p-2 text-center">
+            <div className="relative mb-6">
               <div className="absolute inset-0 bg-rose-400 blur-3xl opacity-20 rounded-full animate-pulse"></div>
               <img
                 src={finalImage}
                 alt="Together Forever"
-                className="w-72 h-72 md:w-96 md:h-96 rounded-full shadow-[0_0_50px_rgba(244,63,94,0.4)] object-cover mb-12 border-8 border-white relative z-10"
+                className="w-48 h-48 md:w-64 md:h-64 rounded-full shadow-[0_0_40px_rgba(244,63,94,0.3)] object-cover border-4 md:border-8 border-white relative z-10 mx-auto"
               />
             </div>
-            <h1 className="text-5xl md:text-8xl font-pacifico text-rose-600 mb-10 drop-shadow-lg text-center">
+            <h1 className="text-3xl md:text-5xl font-pacifico text-rose-600 mb-6 drop-shadow-md leading-tight px-4">
               Love you alot Janah mery Paru bachy ❤️
             </h1>
-            <p className="text-rose-400 text-2xl font-medium animate-bounce mt-4">
+            <p className="text-rose-400 text-xl font-medium animate-bounce mt-2">
               Forever and Always.
             </p>
-            <div className="mt-12 flex gap-4">
+            <div className="mt-8 flex gap-3">
               {Array.from({ length: 5 }).map((_, i) => (
-                <span key={i} className="text-4xl animate-pulse" style={{ animationDelay: `${i * 0.2}s` }}>❤️</span>
+                <span key={i} className="text-3xl animate-pulse" style={{ animationDelay: `${i * 0.2}s` }}>❤️</span>
               ))}
             </div>
           </div>
